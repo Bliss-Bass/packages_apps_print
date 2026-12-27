@@ -2,9 +2,12 @@
   "package_name": "org.billthefarmer.print",
   "name": "Print",
   "category": "core",
-  "delivery": "apk",
+  "delivery": "zip",
   "settings_activity": "org.billthefarmer.print.Print",
   "summary": "Print text and documents from the system Settings entry",
   "image_default": false,
-  "channel": "lineout-24.0"
+  "channel": "lineout-24.0",
+  "privileged": true,
+  "partition": "system",
+  "reboot": true
 }
